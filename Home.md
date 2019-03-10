@@ -11,4 +11,4 @@ Submitted By
 • Goutham Gandreddi – Handling the API calls and adding functionality for adding, deleting , and updating users.
 
 ### Adding user 
-[(!https://github.com/gouthamgandreddi/ASE-LAb-Asignment-6-Team-2-2/blob/master/Screenshots/Add%20user.png)]
+![(https://github.com/gouthamgandreddi/ASE-LAb-Asignment-6-Team-2-2/blob/master/Screenshots/Add%20user.png)]
