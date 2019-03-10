@@ -11,4 +11,20 @@ Submitted By
 • Goutham Gandreddi – Handling the API calls and adding functionality for adding, deleting , and updating users.
 
 ### Adding user 
-![(https://github.com/gouthamgandreddi/ASE-LAb-Asignment-6-Team-2-2/blob/master/Screenshots/Add%20user.png)]
+![](https://github.com/gouthamgandreddi/ASE-LAb-Asignment-6-Team-2-2/blob/master/Screenshots/Add%20user.png)
+![](https://github.com/gouthamgandreddi/ASE-LAb-Asignment-6-Team-2-2/blob/master/Screenshots/Add%20Postman.png)
+
+### Delete User 
+![](https://github.com/gouthamgandreddi/ASE-LAb-Asignment-6-Team-2-2/blob/master/Screenshots/Delete%20User.png)
+![](https://github.com/gouthamgandreddi/ASE-LAb-Asignment-6-Team-2-2/blob/master/Screenshots/Delete%20Postman.png)
+
+### Updating User 
+![](https://github.com/gouthamgandreddi/ASE-LAb-Asignment-6-Team-2-2/blob/master/Screenshots/List%20Users.png)
+![](https://github.com/gouthamgandreddi/ASE-LAb-Asignment-6-Team-2-2/blob/master/Screenshots/List%20Postman.png)
+
+### List User
+![](https://github.com/gouthamgandreddi/ASE-LAb-Asignment-6-Team-2-2/blob/master/Screenshots/Update%20user.png)
+![](https://github.com/gouthamgandreddi/ASE-LAb-Asignment-6-Team-2-2/blob/master/Screenshots/Update%20Postman.png)
+
+
+
